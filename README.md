@@ -46,8 +46,6 @@ Examines hospital strain across different COVID-19 waves and their duration.
 
 - `PowerBI/` – Power BI project file, if included separately.
 - `Dashboard_Previews/` – Dashboard screenshots.
-- `Data/` – Dataset and related information, if included.
-- ZIP archive – Packaged project files.
 
 ## Project Status
 
