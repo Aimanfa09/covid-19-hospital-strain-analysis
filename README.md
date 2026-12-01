@@ -20,19 +20,19 @@ The project explores patterns in hospital admissions, healthcare capacity, and p
 
 Provides a high-level summary of hospital utilization and critical strain trends.
 
-![Executive Overview](Dashboard_Previews/Screenshot2026-12-01010743.png)
+![Executive Overview](Dashboard_Previews/Screenshot%202026-12-01%20010743.png)
 
 ### 2. State Comparison
 
 Explores differences in hospital strain and utilization across states.
 
-![State Comparison](Dashboard_Previews/Screenshot2026-12-01010817.png)
+![State Comparison](Dashboard_Previews/Screenshot%202026-12-01%20010817.png)
 
 ### 3. Wave Analysis
 
 Examines hospital strain across different COVID-19 waves and their duration.
 
-![Wave Analysis](Dashboard_Previews/Screenshot2026-12-01010842.png)
+![Wave Analysis](Dashboard_Previews/Screenshot%202026-12-01%20010842.png)
 
 ## Tools & Technologies
 
@@ -55,6 +55,4 @@ Completed dashboard development and visualization.
 
 ## Author
 
-Aiman Fathima
-
-
+**Aiman Fathima**
